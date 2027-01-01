@@ -3,3 +3,10 @@ LibraryManagementSystem/
 ├── Book.java
 ├── Library.java
 └── Main.java
+
+
+Adding a book :
+------------------
+- Book.java: Stores book information and has a constructor.
+- Library.java: Contains the addBook() method and an ArrayList to store books.
+- Main.java: Shows the menu and takes input from the user.
