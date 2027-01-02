@@ -51,7 +51,7 @@ public class Library {
                 book.title = newTitle;
                 book.author = newAuthor;
                 book.price = newPrice;
-
+                saveBooks();
                 System.out.println("Book updated successfully!");
                 return;
             }
@@ -73,6 +73,8 @@ public class Library {
             if (books.get(i).bookId == id) {
 
                 books.remove(i);
+
+                saveBooks();
 
                 System.out.println("Book deleted successfully!");
                 return;
