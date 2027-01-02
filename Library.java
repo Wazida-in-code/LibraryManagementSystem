@@ -59,5 +59,26 @@ public class Library {
         System.out.println("Book not found!");
     }
 
+    // Delete book method
+    void deleteBook(int id) {
+
+        if (books.isEmpty()) {
+            System.out.println("No books available to delete!");
+            return;
+        }
+
+        for (int i = 0; i < books.size(); i++) {
+
+            if (books.get(i).bookId == id) {
+
+                books.remove(i);
+
+                System.out.println("Book deleted successfully!");
+                return;
+            }
+        }
+
+        System.out.println("Book not found!");
+    }
 
 }

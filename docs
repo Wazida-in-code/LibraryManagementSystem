@@ -29,3 +29,12 @@ LibraryManagementSystem/
 ├── Library.java
 └── Main.java
 All code = https://docs.google.com/document/d/1j9dkhFg-IfT7zaVWlJq_jxs7QDXn9GlGM-eHzZgJOxc/edit?usp=sharing
+
+
+Remove book:
+--------------------
+LibraryManagementSystem/
+│
+├── Library.java
+└── Main.java
+All code: https://docs.google.com/document/d/1BdErpsuRx43iTd8brj0KWlN1OE7hJS71x0f91H_KIsE/edit?usp=sharing

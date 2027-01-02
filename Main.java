@@ -9,12 +9,11 @@ public class Main {
 
         while (true) {
 
-            System.out.println("\n===== LIBRARY MANAGEMENT SYSTEM =====");
             System.out.println("1. Add Book");
             System.out.println("2. View Books");
             System.out.println("3. Update Book");
-            System.out.println("4. Exit");
-
+            System.out.println("4. Delete Book");
+            System.out.println("5. Exit");
             System.out.print("Enter your choice: ");
             int choice = input.nextInt();
 
@@ -68,6 +67,17 @@ public class Main {
                     break;
 
                 case 4:
+                    if (library.books.isEmpty()) {
+                        System.out.println("No books available to delete!");
+                    } else {
+                        System.out.print("Enter Book ID to delete: ");
+                        int deleteId = input.nextInt();
+
+                        library.deleteBook(deleteId);
+                    }
+                    break;
+
+                case 5:
                     System.out.println("Thank you for using the Library System!");
                     input.close();
                     return;
