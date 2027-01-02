@@ -7,6 +7,8 @@ public class Main {
         Scanner input = new Scanner(System.in);
         Library library = new Library();
 
+        library.loadBooks();
+        
         while (true) {
 
             System.out.println("1. Add Book");

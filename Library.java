@@ -1,6 +1,8 @@
 import java.util.ArrayList;
 import java.io.FileWriter;
 import java.io.IOException;
+import java.io.BufferedReader;
+import java.io.FileReader;
 
 public class Library {
 
@@ -8,12 +10,8 @@ public class Library {
 
     // Add book method
     void addBook(Book book) {
-
         books.add(book);
-
         saveBooks();
-
-        System.out.println("Book added successfully!");
     }
 
     // View all books
@@ -93,18 +91,53 @@ public class Library {
             for (Book book : books) {
                 writer.write(
                         book.bookId + "|" +
-                                book.title + "|" +
-                                book.author + "|" +
-                                book.price + "|" +
-                                book.isAvailable + "\n");
+                        book.title + "|" +
+                        book.author + "|" +
+                        book.price + "|" +
+                        book.isAvailable + "\n");
             }
 
             writer.close();
 
-            System.out.println("Books saved successfully!");
+            System.out.println("Books added and saved successfully!");
 
         } catch (IOException e) {
             System.out.println("Error saving books!");
+        }
+    }
+
+
+    // Load books from file
+    void loadBooks() {
+
+        try {
+            FileReader file = new FileReader("books.txt");
+            BufferedReader reader = new BufferedReader(file);
+
+            String line = reader.readLine();
+
+            while (line != null) {
+
+                String[] data = line.split("\\|");
+
+                Book book = new Book(
+                        Integer.parseInt(data[0]),
+                        data[1],
+                        data[2],
+                        Double.parseDouble(data[3]));
+                book.isAvailable = Boolean.parseBoolean(data[4]);
+
+                books.add(book);
+
+                line = reader.readLine();
+            }
+
+            reader.close();
+
+            System.out.println("Books loaded successfully!");
+
+        } catch (IOException e) {
+            System.out.println("No saved books found!");
         }
     }
 }

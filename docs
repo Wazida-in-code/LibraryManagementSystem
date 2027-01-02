@@ -48,3 +48,12 @@ LibraryManagementSystem/
 ├── Main.java
 └── books.txt
 All code: https://docs.google.com/document/d/1GK7TJ9To9MlQB0hz65a8GEC9EtUAVgONcLSG34DIG9s/edit?usp=sharing
+
+
+Load saved books from file:
+------------------------------
+LibraryManagementSystem/
+│
+├── Library.java
+├── Main.java
+https://docs.google.com/document/d/1LeIJgj7wkNaQoHiiX3tkq5rHeWk7KFzrEilbBgQI1Ok/edit?usp=sharing
