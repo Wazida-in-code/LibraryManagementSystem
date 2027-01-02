@@ -34,4 +34,30 @@ public class Library {
         }
     }
 
+
+    // Update book method
+    void updateBook(int id, String newTitle, String newAuthor, double newPrice) {
+
+        if (books.isEmpty()) {
+            System.out.println("No books available to update!");
+            return;
+        }
+
+        for (Book book : books) {
+
+            if (book.bookId == id) {
+
+                book.title = newTitle;
+                book.author = newAuthor;
+                book.price = newPrice;
+
+                System.out.println("Book updated successfully!");
+                return;
+            }
+        }
+
+        System.out.println("Book not found!");
+    }
+
+
 }

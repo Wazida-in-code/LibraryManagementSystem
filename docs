@@ -11,3 +11,21 @@ Adding a book :
 - Library.java: Contains the addBook() method and an ArrayList to store books.
 - Main.java: Shows the menu and takes input from the user.
 All code = https://docs.google.com/document/d/1dMIDg32IsUKK8DuKcutW2nWwVF2ssA6M9O0hMrv5Lzw/edit?tab=t.0#heading=h.yu05runs3w4p
+
+
+View all books:
+------------------
+LibraryManagementSystem/
+│
+├── Library.java
+└── Main.java
+All code = https://docs.google.com/document/d/1IVkfQztp7HRlXvc2F08ByYzgRTz82fyvcytheQ6N-0A/edit?usp=sharing
+
+
+Update book info:
+--------------------
+LibraryManagementSystem/
+│
+├── Library.java
+└── Main.java
+All code = https://docs.google.com/document/d/1j9dkhFg-IfT7zaVWlJq_jxs7QDXn9GlGM-eHzZgJOxc/edit?usp=sharing
