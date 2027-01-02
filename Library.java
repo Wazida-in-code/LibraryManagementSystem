@@ -1,4 +1,6 @@
 import java.util.ArrayList;
+import java.io.FileWriter;
+import java.io.IOException;
 
 public class Library {
 
@@ -6,11 +8,13 @@ public class Library {
 
     // Add book method
     void addBook(Book book) {
+
         books.add(book);
+
+        saveBooks();
 
         System.out.println("Book added successfully!");
     }
-
 
     // View all books
     void viewBooks() {
@@ -33,7 +37,6 @@ public class Library {
             }
         }
     }
-
 
     // Update book method
     void updateBook(int id, String newTitle, String newAuthor, double newPrice) {
@@ -81,4 +84,27 @@ public class Library {
         System.out.println("Book not found!");
     }
 
+    // Save books to file
+    void saveBooks() {
+
+        try {
+            FileWriter writer = new FileWriter("books.txt");
+
+            for (Book book : books) {
+                writer.write(
+                        book.bookId + "|" +
+                                book.title + "|" +
+                                book.author + "|" +
+                                book.price + "|" +
+                                book.isAvailable + "\n");
+            }
+
+            writer.close();
+
+            System.out.println("Books saved successfully!");
+
+        } catch (IOException e) {
+            System.out.println("Error saving books!");
+        }
+    }
 }

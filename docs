@@ -38,3 +38,13 @@ LibraryManagementSystem/
 ├── Library.java
 └── Main.java
 All code: https://docs.google.com/document/d/1BdErpsuRx43iTd8brj0KWlN1OE7hJS71x0f91H_KIsE/edit?usp=sharing
+
+
+Save Book info in a file Permanently:
+--------------------------------------
+LibraryManagementSystem/
+│
+├── Library.java
+├── Main.java
+└── books.txt
+All code: https://docs.google.com/document/d/1GK7TJ9To9MlQB0hz65a8GEC9EtUAVgONcLSG34DIG9s/edit?usp=sharing
