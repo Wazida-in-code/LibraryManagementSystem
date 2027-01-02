@@ -10,4 +10,28 @@ public class Library {
 
         System.out.println("Book added successfully!");
     }
+
+
+    // View all books
+    void viewBooks() {
+
+        if (books.isEmpty()) {
+            System.out.println("No books available!");
+        } else {
+
+            System.out.println("\n===== ALL BOOKS =====");
+
+            for (Book book : books) {
+
+                System.out.println("Book ID: " + book.bookId);
+                System.out.println("Title: " + book.title);
+                System.out.println("Author: " + book.author);
+                System.out.println("Price: " + book.price);
+                System.out.println("Available: " + book.isAvailable);
+
+                System.out.println("----------------------");
+            }
+        }
+    }
+
 }

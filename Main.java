@@ -7,23 +7,50 @@ public class Main {
         Scanner input = new Scanner(System.in);
         Library library = new Library();
 
-        System.out.println("===== ADD NEW BOOK =====");
+       while (true) {
 
-        System.out.print("Enter Book ID: ");
-        int id = input.nextInt();
-        input.nextLine();
+            System.out.println("\n===== LIBRARY MANAGEMENT SYSTEM =====");
+            System.out.println("1. Add Book");
+            System.out.println("2. View Books");
+            System.out.println("3. Exit");
 
-        System.out.print("Enter Book Title: ");
-        String title = input.nextLine();
+            System.out.print("Enter your choice: ");
+            int choice = input.nextInt();
 
-        System.out.print("Enter Author Name: ");
-        String author = input.nextLine();
+            switch (choice) {
 
-        System.out.print("Enter Book Price: ");
-        double price = input.nextDouble();
+                case 1:
+                    input.nextLine();
 
-        Book book = new Book(id, title, author, price);
+                    System.out.print("Enter Book ID: ");
+                    int id = input.nextInt();
+                    input.nextLine();
 
-        library.addBook(book);
+                    System.out.print("Enter Book Title: ");
+                    String title = input.nextLine();
+
+                    System.out.print("Enter Author Name: ");
+                    String author = input.nextLine();
+
+                    System.out.print("Enter Book Price: ");
+                    double price = input.nextDouble();
+
+                    Book book = new Book(id, title, author, price);
+                    library.addBook(book);
+                    break;
+
+                case 2:
+                    library.viewBooks();
+                    break;
+
+                case 3:
+                    System.out.println("Thank you for using the Library System!");
+                    input.close();
+                    return;
+
+                default:
+                    System.out.println("Invalid choice!");
+            }
+        }
     }
 }
